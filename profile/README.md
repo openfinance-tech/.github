@@ -70,6 +70,7 @@ Apps from the [OpenFinance blueprint gallery](https://openfinance.tech/mainframe
 |---|---|
 | [**mcp**](https://github.com/openfinance-tech/mcp) | The OpenFinance MCP server: setup for every AI client, the tool reference, safety notes |
 | [**polymarket-mcp**](https://github.com/openfinance-tech/polymarket-mcp) | How to research and trade Polymarket from Claude, ChatGPT, Grok, Cursor and others, with example configs |
+| [**hyperliquid-mcp**](https://github.com/openfinance-tech/hyperliquid-mcp) | How to research and trade Hyperliquid perps, stock perps and outcome markets from Claude, ChatGPT, Grok, Cursor and others, with example configs |
 | [**skills**](https://github.com/openfinance-tech/skills) | Agent skills for Polymarket, Hyperliquid, Relay, onchain tokens and launches: `npx skills add openfinance-tech/skills -y` |
 | [**self-hosted-perp-dex**](https://github.com/openfinance-tech/self-hosted-perp-dex) | A Hyperliquid perp DEX with an AI agent that you deploy yourself, running on one OpenFinance key |
 
